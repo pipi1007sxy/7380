@@ -1,3 +1,4 @@
 .cursor/
 *.log
 debug_env.js
+.specstory/
